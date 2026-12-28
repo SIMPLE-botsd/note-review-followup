@@ -1,0 +1,52 @@
+test_last_question_and_upper_bound (test_app.ReviewTest.test_last_question_and_upper_bound) ... ok
+test_new_user_card (test_app.ReviewTest.test_new_user_card) ... ok
+test_reject_duplicate_empty_and_cross_round (test_app.ReviewTest.test_reject_duplicate_empty_and_cross_round) ... ok
+test_round_priority_and_idempotency (test_app.ReviewTest.test_round_priority_and_idempotency) ... ok
+test_source_identity_and_corrected_point (test_app.ReviewTest.test_source_identity_and_corrected_point) ... ok
+test_validation (test_app.ReviewTest.test_validation) ... ok
+test_wrong_answer_opens_source_then_recovers (test_app.ReviewTest.test_wrong_answer_opens_source_then_recovers) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.049s
+
+OK
+每组上限 4 固定顺序
+A全对 1主问✓ 2主问✓ 3主问✓ 4主问✓ 覆盖 4
+B纠正 1主问× 2主问✓ 3主问✓ 4主问✓ 覆盖 4
+C连错 1主问✓ 2主问× 3主问✓ 4主问✓ 覆盖 4
+D末题 1主问✓ 2主问✓ 3主问✓ 4主问× 覆盖 4
+E表述 1主问× 2主问✓ 3主问✓ 4主问✓ 覆盖 4
+F多错 1主问× 2主问× 3主问× 4主问✓ 覆盖 4
+{'answered': 24, 'covered': 24, 'eligible': 6, 'immediate': 0, 'errors': 7, 'sources': 7}
+每组上限 4 条件追问
+A全对 1主问✓ 2主问✓ 3主问✓ 4主问✓ 覆盖 4
+B纠正 1主问× 1追问✓ 2主问✓ 3主问✓ 覆盖 3
+C连错 1主问✓ 2主问× 2追问× 3主问✓ 覆盖 3
+D末题 1主问✓ 2主问✓ 3主问✓ 4主问× 覆盖 4
+E表述 1主问× 1追问✓ 2主问✓ 3主问✓ 覆盖 3
+F多错 1主问× 1追问✓ 2主问× 2追问✓ 覆盖 2
+{'answered': 24, 'covered': 19, 'eligible': 5, 'immediate': 5, 'errors': 7, 'sources': 7}
+共同可观察错误 5 紧跟追问 0 5
+每组上限 8 固定顺序
+A全对 1主问✓ 2主问✓ 3主问✓ 4主问✓ 1追问✓ 2追问✓ 3追问✓ 4追问✓ 覆盖 4
+B纠正 1主问× 2主问✓ 3主问✓ 4主问✓ 1追问✓ 2追问✓ 3追问✓ 4追问✓ 覆盖 4
+C连错 1主问✓ 2主问× 3主问✓ 4主问✓ 1追问✓ 2追问× 3追问✓ 4追问✓ 覆盖 4
+D末题 1主问✓ 2主问✓ 3主问✓ 4主问× 1追问✓ 2追问✓ 3追问✓ 4追问✓ 覆盖 4
+E表述 1主问× 2主问✓ 3主问✓ 4主问✓ 1追问✓ 2追问✓ 3追问✓ 4追问✓ 覆盖 4
+F多错 1主问× 2主问× 3主问× 4主问✓ 1追问✓ 2追问✓ 3追问✓ 4追问✓ 覆盖 4
+{'answered': 48, 'covered': 24, 'eligible': 7, 'immediate': 0, 'errors': 8, 'sources': 8}
+每组上限 8 条件追问
+A全对 1主问✓ 2主问✓ 3主问✓ 4主问✓ 覆盖 4
+B纠正 1主问× 1追问✓ 2主问✓ 3主问✓ 4主问✓ 覆盖 4
+C连错 1主问✓ 2主问× 2追问× 3主问✓ 4主问✓ 覆盖 4
+D末题 1主问✓ 2主问✓ 3主问✓ 4主问× 4追问✓ 覆盖 4
+E表述 1主问× 1追问✓ 2主问✓ 3主问✓ 4主问✓ 覆盖 4
+F多错 1主问× 1追问✓ 2主问× 2追问✓ 3主问× 3追问✓ 4主问✓ 覆盖 4
+{'answered': 31, 'covered': 24, 'eligible': 7, 'immediate': 7, 'errors': 8, 'sources': 8}
+共同可观察错误 7 紧跟追问 0 7
+A全对 本轮已结束 True 未解决 []
+B纠正 本轮已结束 True 未解决 []
+C连错 本轮已结束 True 未解决 [2]
+D末题 本轮已结束 True 未解决 []
+E表述 本轮已结束 True 未解决 []
+F多错 本轮已结束 True 未解决 []

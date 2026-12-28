@@ -1,0 +1,19 @@
+erDiagram
+  DECK ||--|{ SESSION : contains
+  SESSION ||--o{ ATTEMPT : records
+  DECK {
+    int id PK
+    text title
+    text cards
+  }
+  SESSION {
+    int id PK
+    int deck FK
+    int previous FK
+    text ordering
+  }
+  ATTEMPT {
+    int session PK,FK
+    int position PK
+    text event
+  }

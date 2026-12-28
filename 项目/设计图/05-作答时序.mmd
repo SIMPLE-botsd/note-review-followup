@@ -1,0 +1,19 @@
+sequenceDiagram
+  actor U as 学生
+  participant W as Web服务
+  participant D as SQLite
+  participant A as 决策器
+  participant T as 来源工具
+  U->>W: 提交轮号、位置和短答
+  W->>D: 获取题卡、题序和已提交事件
+  W->>W: 核对当前轮与位置
+  W->>A: 判定已答题
+  opt 未匹配
+    A->>T: 读取同卡原文
+    T-->>A: 出处和引用正文
+  end
+  A-->>W: 判定、证据与选题动作
+  W->>D: 追加事件并提交
+  W-->>U: 重定向至当前轮
+  U->>W: 重新打开页面
+  W-->>U: 展示反馈与待答题或本轮结果

@@ -1,0 +1,16 @@
+# Python 缓存和本地环境
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+
+# 本地数据库和系统文件
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+.DS_Store
+~$*.docx
